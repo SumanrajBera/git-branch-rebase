@@ -4,7 +4,7 @@ const tasks = [
 ];
 
 const getTasks = () => {
-    return [...tasks].reverse();
+    return tasks.filter(task => !task.completed).slice().reverse();
 };
 
 const createTask = (title) => {
