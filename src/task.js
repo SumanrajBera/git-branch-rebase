@@ -3,6 +3,8 @@ const tasks = [
     { id: 2, title: "Build an API", completed: false }
 ];
 
-const getTasks = () => tasks;
+const getTasks = () => {
+    return [...tasks].reverse();
+};
 
 module.exports = { getTasks };
